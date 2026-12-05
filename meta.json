@@ -1,0 +1,21 @@
+{
+  "repo": "mendeley-academic-reference-full-setup",
+  "product": "Mendeley Academic Reference Full",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "mendeley-academic-reference",
+    "mendeley-academic-reference-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Mendeley Academic Reference Full Setup"
+}
